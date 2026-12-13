@@ -3,7 +3,7 @@
 A small Flutter app that calculates the monthly EMI, total interest and total
 payment for a loan. Built mobile-first and all calculations run on the device, so no network is needed after the app loads.
 
-**Live demo:** <link-here>
+**Live demo:** <https://swarupachinchalikar.github.io/emi_calculator/>
 
 ![EMI Calculator screenshot](assets/screenshots/app.png)
 
